@@ -1,0 +1,161 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,800&display=swap');
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-style: italic;
+}
+
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #111111;
+    padding: 15px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #111111;
+    color: white;
+    }
+
+   
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+h1, h2, h3, p, li, label {
+    color: white;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #E5252A;
+}
+
+.banniere {
+    background-image: url('../img/bannieree.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 350px;
+    box-sizing: border-box;
+}
+
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+input, textarea {
+    padding: 14px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: white;
+}
+
+textarea {
+    min-height: 150px;
+}
+
+button {
+    background-color: #E5252A;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.conteneur-cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.carte {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background-color: #222;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.carte img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 8px 12px;
+    background-color: #E5252A;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    z-index: 2;
+}
+
+.rouge {
+    color: #ed1c24;
+}
+
+.btn-decouvrir {
+    display: inline-block;
+    padding: 15px 35px;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #ed1c24;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-decouvrir:hover {
+    background-color: #ed1c24;
+    color: white;
+}
+
+.btn-Acceuil{
+
+
+}
