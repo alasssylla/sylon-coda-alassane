@@ -1,27 +1,32 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="SYLON" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/theme.css">
-            <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/script.js" defer></script>
 
 </head>
-<body>
+
+<body class="dark">
     <header>
-       <a>
-        <img src="img/logo2.png" alt="">
+        <a>
+            <img src="img/logo2.png" alt="">
 
 
-       </a>
+        </a>
         <nav>
 
-</section>
+            </section>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="apropos.html">À propos</a></li>
                 <li><a href="contact.html">Contact</a></li>
+                <li><button id="theme">Mode Claire / Sombre</button></li>
+
             </ul>
         </nav>
     </header>
@@ -33,25 +38,60 @@
 
     </div>
     <div class="content">
-        
-    </div>         
 
-<form>
-    <label for="nom">Nom :</label>
-    <input type="text" id="nom" name="nom" placeholder="Votre nom">
+    </div>
 
-    <label for="email">E-mail :</label>
-    <input type="email" id="email" name="email" placeholder="Votre adresse e-mail">
+    <form>
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom">
 
-    <label for="sujet">Sujet :</label>
-    <input type="text" id="sujet" name="sujet" placeholder="Sujet du message">
+        <label for="email">E-mail :</label>
+        <input type="email" id="email" name="email" placeholder="Votre adresse e-mail">
 
-    <label for="message">Votre message :</label>
-    <textarea id="message" name="message" placeholder="Écrivez votre message..."></textarea>
+        <label for="sujet">Sujet :</label>
+        <input type="text" id="sujet" name="sujet" placeholder="Sujet du message">
 
-    <button type="submit">Envoyer le message</button>
-</form>
+        <label for="message">Votre message :</label>
+        <textarea id="message" name="message" placeholder="Écrivez votre message..."></textarea>
 
-</ul> 
+        <button type="submit">Envoyer le message</button>
+    </form>
+
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <h2>SYLO<span>N</span></h2>
+                <p>L'élégance en mouvement.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html">À propos</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>Une question sur nos véhicules ?</p>
+                <a href="contact.html">Contactez notre équipe →</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 SYLON - Tous droits réservés</p>
+        </div>
+
+
+
+
+    </footer>
+    </ul>
 </body>
+
 </html>
