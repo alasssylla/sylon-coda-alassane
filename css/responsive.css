@@ -8,3 +8,24 @@
 
     }
 }
+.conteneur-cartes {
+ 
+}
+
+.carte {
+    flex: 1;
+    background-color: #191919;
+    padding: 25px;
+    border-radius: 12px;
+    color: white;
+}
+
+.carte h3 {
+    color: #ed1c24;
+    margin-bottom: 12px;
+}
+
+.carte p {
+    color: #ccc;
+    line-height: 1.5;
+}

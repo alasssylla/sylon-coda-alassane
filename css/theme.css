@@ -104,7 +104,6 @@ button {
     width: 90%;
     margin: 40px auto;
 }
-
 .carte {
     position: relative;
     width: 100%;
@@ -121,7 +120,6 @@ button {
     object-fit: cover;
     object-position: center;
 }
-
 .badge {
     position: absolute;
     top: 15px;
@@ -155,7 +153,60 @@ button {
     color: white;
 }
 
-.btn-Acceuil{
 
+.footer {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #080808;
+    padding: 50px 8% 20px;
+    margin: 0;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
 
+.footer-logo h2 {
+    font-size: 35px;
+    font-style: italic;
+    margin-top: 0;
+}
+
+.footer-logo span {
+    color: #ed1c24;
+}
+
+.footer h3 {
+    color: #ed1c24;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #ed1c24;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    text-align: center;
+    color: #888;
+    font-size: 14px;
 }
