@@ -1,28 +1,36 @@
-const bouton = document.querySelector("#theme");
-const themeEnregistre = localStorage.getItem("theme");
+document.addEventListener("DOMContentLoaded", () => {
 
-if (themeEnregistre === "light") {
-    document.body.classList.remove("dark");
-} else if (themeEnregistre === "dark") {
-    document.body.classList.add("dark");
-}
+    const burger = document.querySelector("#burger");
+    const menu = document.querySelector("#menu");
 
-bouton.addEventListener("click", () => {
-    document.body.classList.toggle("dark");
-    const theme = document.body.classList.contains("dark") ? "dark" : "light";
-    localStorage.setItem("theme", theme);
+    if (!burger || !menu) {
+        console.log("Menu ou bouton introuvable");
+        return;
+    }
+
+    burger.addEventListener("click", () => {
+
+        menu.classList.toggle("ouverte");
+
+        burger.setAttribute(
+            "aria-expanded",
+            menu.classList.contains("ouverte")
+        );
+
+    });
+
 });
 
+const theme = document.querySelector("#theme");
 
+    if (theme) {
 
-const swiper = new Swiper(".swiper", {
-  effect: "fade",
-  speed: 700,
-  loop: true,
-  pagination: { el: ".swiper-pagination", clickable: true },
-  navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
-  keyboard: { enabled: true }
-});
+        theme.addEventListener("click", () => {
 
+            document.body.classList.toggle("dark");
+            document.body.classList.toggle("light");
 
+        });
+
+    }
 
