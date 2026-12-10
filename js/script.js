@@ -13,11 +13,7 @@ bouton.addEventListener("click", () => {
     localStorage.setItem("theme", theme);
 });
 
-/*
-const burger = document.querySelector("#burger");
-const menu = document.querySelector("#menu");
-burger.addEventListener("click",() => menu.classList.toggle ("ouverte"));
-*/
+
 
 const swiper = new Swiper(".swiper", {
   effect: "fade",
@@ -28,25 +24,5 @@ const swiper = new Swiper(".swiper", {
   keyboard: { enabled: true }
 });
 
-const burger = document.querySelector("#burger");
-const menu = document.querySelector("#menu");
 
-document.addEventListener("DOMContentLoaded", () => {
 
-    const burger = document.querySelector("#burger");
-    const menu = document.querySelector("#menu");
-
-    if (burger && menu) {
-
-        burger.addEventListener("click", () => {
-
-            menu.classList.toggle("ouverte");
-
-            const ouvert = menu.classList.contains("ouverte");
-
-            burger.setAttribute("aria-expanded", ouvert);
-        });
-
-    }
-
-});
