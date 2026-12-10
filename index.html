@@ -1,125 +1,156 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="SYLON" content="width=device-width, initial-scale=1.0">
-    <title>SYLON</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SYLON - Location automobile premium</title>
+
     <link rel="stylesheet" href="css/theme.css">
     <link rel="stylesheet" href="css/responsive.css">
+
     <script src="js/script.js" defer></script>
 </head>
 
 <body class="dark">
-    <header>
+
+    <!-- EN-TÊTE -->
+    <header class="entete">
+
         <a href="index.html">
-            <img src="img/logo2.png" alt="">
+            <img src="img/logo2.png" alt="Logo SYLON">
         </a>
-        <nav>
 
-            </section>
+        <button id="burger" type="button"
+                aria-controls="menu"
+                aria-expanded="false">
+            ☰ Menu
+        </button>
 
+        <nav id="menu" class="menu">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="apropos.html">À propos</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><button id="theme">Mode Claire / Sombre</button></li>
+                <li>
+                    <button id="theme">Mode Clair / Sombre</button>
+                </li>
             </ul>
         </nav>
+
     </header>
 
-    <div class="banniere">
-        <div class="overlay">
-            <h1>L'élégance en <span class="rouge">mouvement.</span></h1>
-            <p>Découvrez notre sélection de véhicules allant de la berline au SUV premium.</p>
-            <a href="#vehicules" class="btn-decouvrir">
-    Découvrir nos véhicules →
-</a>
+    <!-- BANNIÈRE -->
+    <main>
+
+        <section class="banniere">
+
+            <div class="overlay">
+
+                <h1>
+                    L'élégance en <span class="rouge">mouvement.</span>
+                </h1>
+
+                <p class="description">
+                    Découvrez notre sélection de véhicules allant
+                    de la berline au SUV premium.
+                </p>
+
+                <a href="#vehicules" class="btn-decouvrir">
+                    Découvrir nos véhicules →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- NOS VÉHICULES -->
+        <section id="vehicules" class="conteneur-cartes">
+
+            <a href="voitureendetail.html" class="carte">
+                <div class="badge">Mercedes</div>
+                <img src="img/cla.jpg.webp" alt="Mercedes-AMG CLA 45 S">
+            </a>
+
+            <div class="carte">
+                <div class="badge">BMW</div>
+                <img src="img/bm.webp" alt="BMW">
+            </div>
+
+            <div class="carte">
+                <div class="badge">Audi</div>
+                <img src="img/rs7.jpg" alt="Audi">
+            </div>
+
+            <div class="carte">
+                <div class="badge">Porsche</div>
+                <img src="img/porche.avif" alt="Porsche">
+            </div>
+
+            <div class="carte">
+                <div class="badge">Ferrari</div>
+                <img src="img/ferrari.jpeg" alt="Ferrari">
+            </div>
+
+            <div class="carte">
+                <div class="badge">Lamborghini</div>
+                <img src="img/lambo.webp" alt="Lamborghini">
+            </div>
+
+            <div class="carte">
+                <div class="badge">Tesla</div>
+                <img src="img/tesla.avif" alt="Tesla">
+            </div>
+
+            <div class="carte">
+                <div class="badge">Range Rover</div>
+                <img src="img/ranger.avif" alt="Range Rover">
+            </div>
+
+            <div class="carte">
+                <div class="badge">Bentley</div>
+                <img src="img/bantlay.jpg" alt="Bentley">
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <h2>SYLO<span>N</span></h2>
+                <p>L'élégance en mouvement.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Navigation</h3>
+
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>Une question sur nos véhicules ?</p>
+                <a href="contact.html">Contactez notre équipe →</a>
+            </div>
+
         </div>
-    </div>
-<div class="conteneur-cartes">
 
-    <div class="carte">
-        <div class="badge">Mercedes</div>
-        <img src="img/cla.jpg.webp" alt="Mercedes">
-    </div>
-
-    <div class="carte">
-        <div class="badge">BMW</div>
-        <img src="img/bm.webp" alt="BMw">
-    </div>
-
-    <div class="carte">
-        <div class="badge">Audi</div>
-        <img src="img/rs7.jpg" alt="Audi">
-    </div>
- <div class="carte">
-        <div class="badge">Porsche</div>
-        <img src="img/porche.avif" alt="Porsche">
-    </div>
-
-    <div class="carte">
-        <div class="badge">Ferrari</div>
-        <img src="img/ferrari.jpeg" alt="Ferrari">
-    </div>
-
-    <div class="carte">
-        <div class="badge">Lamborghini</div>
-        <img src="img/lambo.webp" alt="Lamborghini">
-    </div>
-
-    <div class="carte">
-        <div class="badge">Tesla</div>
-        <img src="img/tesla.avif" alt="tesla">
-    </div>
-
-    <div class="carte">
-        <div class="badge">Range Rover</div>
-        <img src="img/ranger.avif" alt="Range Rover">
-    </div>
-
-    <div class="carte">
-        <div class="badge">Bentley</div>
-        <img src="img/bantlay.jpg" alt="Bentley">
-    </div>
-</div>
-<footer class="footer">
-
-    <div class="footer-container">
-
-        <div class="footer-logo">
-            <h2>SYLO<span>N</span></h2>
-            <p>L'élégance en mouvement.</p>
+        <div class="footer-bottom">
+            <p>© 2026 SYLON - Tous droits réservés</p>
         </div>
 
-        <div class="footer-links">
-            <h3>Navigation</h3>
-        <ul>
-           <li><a href="index.html">Accueil</a></li>
-           <li><a href="apropos.html">À propos</a></li>
-           <li><a href="contact.html">Contact</a></li>
-        </ul>
-        </div>
-
-        <div class="footer-contact">
-            <h3>Contact</h3>
-            <p>Une question sur nos véhicules ?</p>
-            <a href="contact.html">Contactez notre équipe →</a>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>© 2026 SYLON - Tous droits réservés</p>
-    </div>
-
-</footer>
-
-
-
-</div>
- </div>
+    </footer>
 
 </body>
-
 </html>
