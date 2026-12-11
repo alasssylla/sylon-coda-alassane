@@ -21,6 +21,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
+
+
 const theme = document.querySelector("#theme");
 
     if (theme) {
@@ -34,3 +36,21 @@ const theme = document.querySelector("#theme");
 
     }
 
+
+
+
+const swiper = new Swiper(".swiper", {
+
+    loop: true,
+
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    }
+
+});
